@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,350 · **Forks**: 3,510 · **Open issues**: 5,577 · **Contributors**: 501
+- **Stars**: 33,352 · **Forks**: 3,510 · **Open issues**: 5,577 · **Contributors**: 501
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 12 | 3 | 0 | 0 | 18 |
-| last60d | 2026-09-30 | 2 | 21 | 7 | 0 | 2 | 35 |
-| 90d | 2026-08-31 | 3 | 24 | 9 | 0 | 3 | 40 |
-| last180d | 2026-06-02 | 4 | 50 | 13 | 20 | 11 | 83 |
-| 360d | 2025-12-04 | 10 | 118 | 22 | 54 | 35 | 183 |
-| last720d | 2024-12-09 | 21 | 355 | 33 | 168 | 67 | 462 |
+| 30d | 2026-10-31 | 1 | 12 | 3 | 0 | 0 | 18 |
+| last60d | 2026-10-01 | 2 | 21 | 7 | 0 | 2 | 35 |
+| 90d | 2026-09-01 | 3 | 23 | 9 | 0 | 3 | 40 |
+| last180d | 2026-06-03 | 4 | 50 | 13 | 20 | 11 | 83 |
+| 360d | 2025-12-05 | 10 | 118 | 22 | 54 | 35 | 183 |
+| last720d | 2024-12-10 | 21 | 355 | 33 | 168 | 67 | 462 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:36:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:59:30Z._
