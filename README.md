@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.10.0` (2026-11-10)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-07
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 33,362 · **Forks**: 3,509 · **Open issues**: 5,582 · **Contributors**: 502
+- **Stars**: 33,370 · **Forks**: 3,510 · **Open issues**: 5,582 · **Contributors**: 503
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 4158 · **Open PRs**: 67 · **Closed issues**: 5462 · **Open issues**: 120 · **Commits**: 11474
+- **Releases**: 75 · **Merged PRs**: 4159 · **Open PRs**: 69 · **Closed issues**: 5462 · **Open issues**: 120 · **Commits**: 11475
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 11 | 3 | 1 | 4 | 9 |
-| last60d | 2026-10-07 | 2 | 20 | 7 | 2 | 5 | 35 |
-| 90d | 2026-09-07 | 2 | 24 | 8 | 2 | 6 | 39 |
-| last180d | 2026-06-09 | 4 | 49 | 13 | 18 | 13 | 70 |
-| 360d | 2025-12-11 | 9 | 112 | 22 | 55 | 38 | 180 |
-| last720d | 2024-12-16 | 21 | 348 | 33 | 170 | 68 | 455 |
+| 30d | 2026-11-08 | 1 | 12 | 5 | 1 | 4 | 10 |
+| last60d | 2026-10-09 | 2 | 21 | 8 | 2 | 5 | 36 |
+| 90d | 2026-09-09 | 2 | 25 | 10 | 2 | 6 | 40 |
+| last180d | 2026-06-11 | 4 | 43 | 15 | 18 | 13 | 71 |
+| 360d | 2025-12-13 | 9 | 110 | 24 | 52 | 36 | 181 |
+| last720d | 2024-12-18 | 21 | 344 | 34 | 168 | 68 | 448 |
 
 ## Release assets
 
@@ -88,6 +88,25 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/certbot/certbot/releases/download/v5.10.0/SHA256SUMS) | 1.6 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/certbot/certbot/releases/download/v5.10.0/SHA256SUMS.asc) | 659 B | `other` |
 
+## Distribution status
+
+Reported by **870** distros on [repology.org](https://repology.org/project/certbot). **230** are ✅ on the latest upstream release, **605** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.5.0` | ⚠️ outdated |
+| Debian 14 | `5.5.0` | ⚠️ outdated |
+| Debian 13 | `4.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.0.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.9.0` | ⚠️ outdated |
+| Arch | `5.10.0` | ✅ latest |
+| Homebrew | `5.10.0` | ✅ latest |
+| Fedora rawhide | `5.8.0` | ⚠️ outdated |
+| Nix unstable | `5.10.0` | ✅ latest |
+| Void | `5.1.0` | ⚠️ outdated |
+| Alpine edge | `5.9.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.10.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `certbot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +116,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:42:54Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:03:18Z._
