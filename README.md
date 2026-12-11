@@ -14,13 +14,13 @@ x install certbot
 
 ## Code insight
 
-Total: **73,734** lines of code across **725** files in the top 5 languages.
+Total: **73,686** lines of code across **726** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 58,144 | 5,377 | 11,855 | 366 |
-| Bitbake | 6,296 | 3,415 | 1,706 | 237 |
-| ReStructuredText | 2,683 | 0 | 933 | 97 |
+| Python | 58,109 | 5,377 | 11,856 | 366 |
+| Bitbake | 6,302 | 3,421 | 1,709 | 238 |
+| ReStructuredText | 2,685 | 0 | 933 | 97 |
 | Sh | 2,066 | 520 | 346 | 20 |
 | Json | 1,446 | 0 | 0 | 5 |
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,379 · **Forks**: 3,511 · **Open issues**: 5,584 · **Contributors**: 503
+- **Stars**: 33,378 · **Forks**: 3,512 · **Open issues**: 5,584 · **Contributors**: 504
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 4163 · **Open PRs**: 71 · **Closed issues**: 5463 · **Open issues**: 121 · **Commits**: 11483
+- **Releases**: 76 · **Merged PRs**: 4169 · **Open PRs**: 67 · **Closed issues**: 5465 · **Open issues**: 119 · **Commits**: 11489
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 11 | 7 | 2 | 5 | 20 |
-| last60d | 2026-10-11 | 3 | 25 | 10 | 3 | 6 | 46 |
-| 90d | 2026-09-11 | 3 | 29 | 12 | 3 | 7 | 50 |
-| last180d | 2026-06-13 | 5 | 47 | 17 | 17 | 14 | 81 |
-| 360d | 2025-12-15 | 10 | 114 | 26 | 53 | 37 | 191 |
-| last720d | 2024-12-20 | 22 | 343 | 36 | 168 | 69 | 449 |
+| 30d | 2026-11-11 | 1 | 16 | 4 | 3 | 4 | 28 |
+| last60d | 2026-10-12 | 3 | 31 | 6 | 5 | 4 | 54 |
+| 90d | 2026-09-12 | 3 | 35 | 8 | 5 | 5 | 58 |
+| last180d | 2026-06-14 | 5 | 53 | 13 | 18 | 12 | 89 |
+| 360d | 2025-12-16 | 10 | 120 | 22 | 55 | 34 | 199 |
+| last720d | 2024-12-21 | 22 | 349 | 32 | 169 | 67 | 455 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:53:40Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:27:31Z._
