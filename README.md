@@ -41,7 +41,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.11.0` (2026-12-09)
+- **Latest**: `v5.12.0` (2026-12-15)
 - **Last commit**: 2026-12-15
 - **Assets in release**: 19
 
@@ -51,42 +51,42 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 4173 · **Open PRs**: 67 · **Closed issues**: 5468 · **Open issues**: 118 · **Commits**: 11493
+- **Releases**: 77 · **Merged PRs**: 4174 · **Open PRs**: 67 · **Closed issues**: 5468 · **Open issues**: 118 · **Commits**: 11498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 18 | 4 | 6 | 3 | 30 |
-| last60d | 2026-10-16 | 3 | 33 | 6 | 7 | 3 | 55 |
-| 90d | 2026-09-16 | 3 | 39 | 8 | 8 | 4 | 63 |
-| last180d | 2026-06-18 | 5 | 55 | 13 | 21 | 9 | 93 |
-| 360d | 2025-12-20 | 10 | 122 | 22 | 58 | 31 | 204 |
-| last720d | 2024-12-25 | 22 | 353 | 32 | 172 | 65 | 458 |
+| 30d | 2026-11-16 | 2 | 19 | 4 | 6 | 3 | 35 |
+| last60d | 2026-10-17 | 4 | 32 | 6 | 6 | 3 | 60 |
+| 90d | 2026-09-17 | 4 | 40 | 8 | 8 | 4 | 68 |
+| last180d | 2026-06-19 | 6 | 55 | 13 | 21 | 9 | 98 |
+| 360d | 2025-12-21 | 11 | 123 | 22 | 58 | 31 | 209 |
+| last720d | 2024-12-26 | 23 | 354 | 32 | 172 | 65 | 463 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [acme-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/acme-5.11.0.tar.gz) | 89.5 KiB | `native/unknown` |
-| [certbot-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot-5.11.0.tar.gz) | 697.1 KiB | `native/unknown` |
-| [certbot_apache-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_apache-5.11.0.tar.gz) | 5.9 KiB | `native/unknown` |
-| [certbot_dns_cloudflare-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_cloudflare-5.11.0.tar.gz) | 17.6 KiB | `native/unknown` |
-| [certbot_dns_digitalocean-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_digitalocean-5.11.0.tar.gz) | 14.3 KiB | `native/unknown` |
-| [certbot_dns_dnsimple-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_dnsimple-5.11.0.tar.gz) | 12.0 KiB | `native/unknown` |
-| [certbot_dns_dnsmadeeasy-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_dnsmadeeasy-5.11.0.tar.gz) | 12.2 KiB | `native/unknown` |
-| [certbot_dns_gehirn-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_gehirn-5.11.0.tar.gz) | 12.1 KiB | `native/unknown` |
-| [certbot_dns_google-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_google-5.11.0.tar.gz) | 24.6 KiB | `native/unknown` |
-| [certbot_dns_linode-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_linode-5.11.0.tar.gz) | 12.3 KiB | `native/unknown` |
-| [certbot_dns_luadns-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_luadns-5.11.0.tar.gz) | 12.0 KiB | `native/unknown` |
-| [certbot_dns_nsone-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_nsone-5.11.0.tar.gz) | 12.1 KiB | `native/unknown` |
-| [certbot_dns_ovh-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_ovh-5.11.0.tar.gz) | 12.5 KiB | `native/unknown` |
-| [certbot_dns_rfc2136-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_rfc2136-5.11.0.tar.gz) | 16.5 KiB | `native/unknown` |
-| [certbot_dns_route53-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_route53-5.11.0.tar.gz) | 15.4 KiB | `native/unknown` |
-| [certbot_dns_sakuracloud-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_dns_sakuracloud-5.11.0.tar.gz) | 12.1 KiB | `native/unknown` |
-| [certbot_nginx-5.11.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.11.0/certbot_nginx-5.11.0.tar.gz) | 6.4 KiB | `native/unknown` |
-| [SHA256SUMS](https://github.com/certbot/certbot/releases/download/v5.11.0/SHA256SUMS) | 1.6 KiB | `other` |
-| [SHA256SUMS.asc](https://github.com/certbot/certbot/releases/download/v5.11.0/SHA256SUMS.asc) | 699 B | `other` |
+| [acme-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/acme-5.12.0.tar.gz) | 89.0 KiB | `native/unknown` |
+| [certbot-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot-5.12.0.tar.gz) | 695.6 KiB | `native/unknown` |
+| [certbot_apache-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_apache-5.12.0.tar.gz) | 5.9 KiB | `native/unknown` |
+| [certbot_dns_cloudflare-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_cloudflare-5.12.0.tar.gz) | 17.5 KiB | `native/unknown` |
+| [certbot_dns_digitalocean-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_digitalocean-5.12.0.tar.gz) | 14.2 KiB | `native/unknown` |
+| [certbot_dns_dnsimple-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_dnsimple-5.12.0.tar.gz) | 12.0 KiB | `native/unknown` |
+| [certbot_dns_dnsmadeeasy-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_dnsmadeeasy-5.12.0.tar.gz) | 12.1 KiB | `native/unknown` |
+| [certbot_dns_gehirn-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_gehirn-5.12.0.tar.gz) | 12.0 KiB | `native/unknown` |
+| [certbot_dns_google-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_google-5.12.0.tar.gz) | 24.5 KiB | `native/unknown` |
+| [certbot_dns_linode-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_linode-5.12.0.tar.gz) | 12.2 KiB | `native/unknown` |
+| [certbot_dns_luadns-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_luadns-5.12.0.tar.gz) | 11.9 KiB | `native/unknown` |
+| [certbot_dns_nsone-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_nsone-5.12.0.tar.gz) | 12.0 KiB | `native/unknown` |
+| [certbot_dns_ovh-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_ovh-5.12.0.tar.gz) | 12.4 KiB | `native/unknown` |
+| [certbot_dns_rfc2136-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_rfc2136-5.12.0.tar.gz) | 16.4 KiB | `native/unknown` |
+| [certbot_dns_route53-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_route53-5.12.0.tar.gz) | 15.3 KiB | `native/unknown` |
+| [certbot_dns_sakuracloud-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_sakuracloud-5.12.0.tar.gz) | 12.0 KiB | `native/unknown` |
+| [certbot_nginx-5.12.0.tar.gz](https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_nginx-5.12.0.tar.gz) | 6.4 KiB | `native/unknown` |
+| [SHA256SUMS](https://github.com/certbot/certbot/releases/download/v5.12.0/SHA256SUMS) | 1.6 KiB | `other` |
+| [SHA256SUMS.asc](https://github.com/certbot/certbot/releases/download/v5.12.0/SHA256SUMS.asc) | 659 B | `other` |
 
 ## Improve this data
 
@@ -97,4 +97,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:58:15Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:48:27Z._
