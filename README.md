@@ -14,11 +14,11 @@ x install certbot
 
 ## Code insight
 
-Total: **73,719** lines of code across **726** files in the top 5 languages.
+Total: **73,720** lines of code across **726** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 58,140 | 5,379 | 11,860 | 366 |
+| Python | 58,140 | 5,379 | 11,859 | 366 |
 | Bitbake | 6,302 | 3,421 | 1,709 | 238 |
 | ReStructuredText | 2,687 | 0 | 933 | 97 |
 | Sh | 2,066 | 520 | 346 | 20 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.12.0` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 33,387 · **Forks**: 3,512 · **Open issues**: 5,586 · **Contributors**: 506
+- **Stars**: 33,389 · **Forks**: 3,512 · **Open issues**: 5,587 · **Contributors**: 506
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 4174 · **Open PRs**: 67 · **Closed issues**: 5468 · **Open issues**: 118 · **Commits**: 11498
+- **Releases**: 77 · **Merged PRs**: 4175 · **Open PRs**: 67 · **Closed issues**: 5468 · **Open issues**: 119 · **Commits**: 11499
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 19 | 4 | 6 | 3 | 35 |
-| last60d | 2026-10-17 | 4 | 32 | 6 | 6 | 3 | 60 |
-| 90d | 2026-09-17 | 4 | 40 | 8 | 8 | 4 | 68 |
-| last180d | 2026-06-19 | 6 | 55 | 13 | 21 | 9 | 98 |
-| 360d | 2025-12-21 | 11 | 123 | 22 | 58 | 31 | 209 |
-| last720d | 2024-12-26 | 23 | 354 | 32 | 172 | 65 | 463 |
+| 30d | 2026-11-17 | 2 | 20 | 4 | 6 | 4 | 37 |
+| last60d | 2026-10-18 | 4 | 33 | 6 | 6 | 4 | 62 |
+| 90d | 2026-09-18 | 4 | 41 | 8 | 8 | 5 | 70 |
+| last180d | 2026-06-20 | 6 | 56 | 13 | 21 | 10 | 100 |
+| 360d | 2025-12-22 | 11 | 124 | 22 | 57 | 32 | 211 |
+| last720d | 2024-12-27 | 23 | 355 | 32 | 172 | 66 | 464 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:48:27Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:19:04Z._
