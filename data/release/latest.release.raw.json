@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 91129,
       "digest": "sha256:e4270f5c0b9d1999ccac9ea8eda5b183cd29ac9832daaf3edf37765187644b50",
-      "download_count": 8,
+      "download_count": 16,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:55Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/acme-5.12.0.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 712306,
       "digest": "sha256:e97419410ef125091882fbd8b14229d3a743c563724a354d682ad639a45fee96",
-      "download_count": 9,
+      "download_count": 21,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:55Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot-5.12.0.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5996,
       "digest": "sha256:237819f8c5cd4d97743ed343352bfb8edfffc28467ce3a7c8f5f531013ee7c42",
-      "download_count": 5,
+      "download_count": 12,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:55Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_apache-5.12.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17924,
       "digest": "sha256:32c249d2d7b7fb289ce78c57c00c21de14a12cd9114491a389033e8922d5570b",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:55Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_cloudflare-5.12.0.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14500,
       "digest": "sha256:fe9a4f03938c4624d6b8918bc38046e6d2253369c864184f67e8a94b391dd2b9",
-      "download_count": 6,
+      "download_count": 12,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:55Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_digitalocean-5.12.0.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12244,
       "digest": "sha256:11a9a5060ec41a832b77877b2121e60ab53d311b4675eac5410bce03c520c88d",
-      "download_count": 6,
+      "download_count": 13,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_dnsimple-5.12.0.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12402,
       "digest": "sha256:b7ed02da22de3fd085a8da20c483c17b1d39cd71c864af8c425eda3dbc0ada20",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_dnsmadeeasy-5.12.0.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 12339,
       "digest": "sha256:a3b1f01813f5e2d55c856dd4577610b5b71511774a92e466b899916197a09781",
-      "download_count": 7,
+      "download_count": 14,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_gehirn-5.12.0.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 25120,
       "digest": "sha256:c1278778c5930dc49336322d7461cac3858762cbb3237a98639d6c4faed9fc7f",
-      "download_count": 6,
+      "download_count": 12,
       "created_at": "2026-12-15T21:12:55Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_google-5.12.0.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12540,
       "digest": "sha256:c96be45bc3a19eb75c0ea75634ed6e8a4c76f2476ff6d014dd63654b83e6c4da",
-      "download_count": 7,
+      "download_count": 14,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_linode-5.12.0.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12233,
       "digest": "sha256:117fffc29f4785d1a7aa0a32949b4aac86b3c693c2f8db4a20da23974f605e5b",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_luadns-5.12.0.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 12336,
       "digest": "sha256:0704f297f15530ce3c993e335a730dd4770c7d20eda30d8933c3ebfac18f75ac",
-      "download_count": 4,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:56Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_nsone-5.12.0.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 12685,
       "digest": "sha256:870a7de5fff51a848303092ce2a2ed56e27654e65082460792a1fb6f02635182",
-      "download_count": 4,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_ovh-5.12.0.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 16836,
       "digest": "sha256:e3c6922b15f1f19ee60c12c6e8c630a1f30c3f6847fad4dfa53b29dc9cddee7a",
-      "download_count": 4,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_rfc2136-5.12.0.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 15665,
       "digest": "sha256:3de64bb12828e239de686662d598a95e226347bad28f6509f7bb049ddd9986fd",
-      "download_count": 4,
+      "download_count": 10,
       "created_at": "2026-12-15T21:12:56Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_route53-5.12.0.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 12330,
       "digest": "sha256:a59a41f92d25e425bf491cbba847e05081b0e1aad0f1fe3857ec2fb24f1e4f23",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-15T21:12:57Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_dns_sakuracloud-5.12.0.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 6553,
       "digest": "sha256:45bbcc2faa26b914e61dbcdd385a7cc64790e336938e3eaa0db028ea4ce4ea95",
-      "download_count": 5,
+      "download_count": 12,
       "created_at": "2026-12-15T21:12:57Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/certbot_nginx-5.12.0.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1669,
       "digest": "sha256:5104f898633c1bf48db5660cf5af0e71f88b0c4936d171059cb0315a8769dc90",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-15T21:12:57Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/SHA256SUMS"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 659,
       "digest": "sha256:f4bcc6dcd70e58aa48d9f44b9c05ccf975e1f40886f47ba14d27c48e985cc929",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-15T21:12:57Z",
       "updated_at": "2026-12-15T21:12:57Z",
       "browser_download_url": "https://github.com/certbot/certbot/releases/download/v5.12.0/SHA256SUMS.asc"
@@ -726,11 +726,11 @@
   "body": "### Added\n\n- `certbot certificates` now shows the key strength of listed certificates. ([#10856](https://github.com/certbot/certbot/issues/10856))\n\n### Changed\n\n- Dropped support for Python 3.10, which hit EOL earlier this year. Certbot's oldest supported Python version is now 3.11. ([#10804](https://github.com/certbot/certbot/issues/10804))\n- In versions of Apache compiled against OpenSSL 3.5.0 or later, the options file we install now allows ML-KEM hybrid handshakes. ([#10840](https://github.com/certbot/certbot/issues/10840))\n- The message shown after a certificate is issued now asks users to help support the development of Certbot at https://eff.org/support-certbot. ([#10844](https://github.com/certbot/certbot/issues/10844))\n- Previously, Certbot and ACME mirrored types from the cryptography package which added maintenance friction. Instead, we now import those types directly. This won't meaningfully affect users, but it does remove `acme.crypto_util.CertificateIssuerPrivateKeyTypesTpl`, a value which is technically public API but we're pretty sure nobody uses. ([#10861](https://github.com/certbot/certbot/issues/10861))\n\n### Fixed\n\n- Listed several flags under additional subcommands in `--help` output, mostly under `reconfigure`. ([#10848](https://github.com/certbot/certbot/issues/10848))\n- Updates the josepy version used in both certbot and acme to 2.4.0, which addresses two high-impact security vulnerabilities:\n  * https://github.com/certbot/josepy/security/advisories/GHSA-9vrr-mv4r-2xhg\n  * https://github.com/certbot/josepy/security/advisories/GHSA-8x3q-h44v-5jrc\n\n  Most users of Certbot are unaffected by these. Users of acme who parse untrusted input, such as ACME servers, should update to acme v5.12.0.\n\n  ([#10870](https://github.com/certbot/certbot/issues/10870))\n\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/certbot/certbot/releases/483893188/reactions",
-    "total_count": 8,
+    "total_count": 9,
     "+1": 1,
     "-1": 0,
     "laugh": 1,
-    "hooray": 3,
+    "hooray": 4,
     "confused": 0,
     "heart": 1,
     "rocket": 1,
