@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 22 | 5 | 6 | 6 | 44 |
-| last60d | 2026-10-20 | 5 | 35 | 7 | 6 | 6 | 69 |
-| 90d | 2026-09-20 | 5 | 44 | 9 | 8 | 7 | 77 |
-| last180d | 2026-06-22 | 7 | 59 | 14 | 20 | 11 | 107 |
-| 360d | 2025-12-24 | 12 | 127 | 23 | 58 | 33 | 218 |
-| last720d | 2024-12-29 | 24 | 357 | 33 | 171 | 67 | 470 |
+| 30d | 2026-11-20 | 3 | 20 | 5 | 6 | 6 | 39 |
+| last60d | 2026-10-21 | 5 | 34 | 7 | 6 | 6 | 64 |
+| 90d | 2026-09-21 | 5 | 44 | 9 | 8 | 7 | 76 |
+| last180d | 2026-06-23 | 7 | 59 | 14 | 20 | 11 | 103 |
+| 360d | 2025-12-25 | 12 | 127 | 23 | 58 | 33 | 218 |
+| last720d | 2024-12-30 | 24 | 357 | 33 | 171 | 67 | 470 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:05:33Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:58:37Z._
