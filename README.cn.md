@@ -42,27 +42,27 @@ x install certbot
 ## 发布
 
 - **最新版本**: `v5.12.1` (2026-12-17)
-- **最近提交**: 2026-12-17
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 19 个
 
 ## 流行度
 
-- **Star**: 33,390 · **Fork**: 3,509 · **开放 issue**: 5,589 · **贡献者**: 506
+- **Star**: 33,390 · **Fork**: 3,509 · **开放 issue**: 5,588 · **贡献者**: 506
 
 ## 累计统计
 
-- **发布数**: 78 · **已合并 PR**: 4178 · **开放 PR**: 67 · **已关闭 issue**: 5469 · **开放 issue**: 120 · **提交数**: 11505
+- **发布数**: 78 · **已合并 PR**: 4179 · **开放 PR**: 67 · **已关闭 issue**: 5468 · **开放 issue**: 120 · **提交数**: 11506
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 20 | 5 | 6 | 6 | 39 |
-| last60d | 2026-10-23 | 5 | 34 | 7 | 6 | 6 | 64 |
-| 90d | 2026-09-23 | 5 | 44 | 8 | 8 | 7 | 76 |
-| last180d | 2026-06-25 | 7 | 59 | 14 | 20 | 11 | 103 |
-| 360d | 2025-12-27 | 12 | 127 | 23 | 58 | 33 | 218 |
-| last720d | 2025-01-01 | 24 | 357 | 33 | 171 | 67 | 470 |
+| 30d | 2026-11-23 | 3 | 21 | 5 | 6 | 6 | 40 |
+| last60d | 2026-10-24 | 5 | 35 | 7 | 6 | 6 | 65 |
+| 90d | 2026-09-24 | 5 | 45 | 8 | 8 | 7 | 77 |
+| last180d | 2026-06-26 | 7 | 60 | 13 | 20 | 11 | 104 |
+| 360d | 2025-12-28 | 12 | 128 | 23 | 58 | 33 | 219 |
+| last720d | 2025-01-02 | 24 | 357 | 33 | 171 | 67 | 471 |
 
 ## Release 资产
 
@@ -88,6 +88,25 @@ x install certbot
 | [SHA256SUMS](https://github.com/certbot/certbot/releases/download/v5.12.1/SHA256SUMS) | 1.6 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/certbot/certbot/releases/download/v5.12.1/SHA256SUMS.asc) | 699 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/certbot) 上共有 **900** 个发行版报告此项目。**135** 个 ✅ 已是最新上游版本，**734** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.5.0` | ⚠️ outdated |
+| Debian 14 | `5.5.0` | ⚠️ outdated |
+| Debian 13 | `4.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.0.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.9.0` | ⚠️ outdated |
+| Arch | `5.12.0` | ⚠️ outdated |
+| Homebrew | `5.12.1` | ✅ latest |
+| Fedora rawhide | `5.12.0` | ⚠️ outdated |
+| Nix unstable | `5.10.0` | ⚠️ outdated |
+| Void | `5.1.0` | ⚠️ outdated |
+| Alpine edge | `5.12.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.11.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 certbot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `certbot` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +116,4 @@ certbot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:02:21Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:03:39Z._
