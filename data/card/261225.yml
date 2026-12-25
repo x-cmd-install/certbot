@@ -1,0 +1,188 @@
+about:
+  description: "Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol."
+  license: NOASSERTION
+  homepage: 
+  head: 8ed2492
+  archived: false
+  latestVersion: "v5.12.1"
+  latestRelease: "v5.12.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T05:54:13Z
+timeline:
+  created: 2014-11-12
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 33392
+  watcher: 729
+  fork: 3509
+  release: 78
+  contributor: 506
+  pullRequest: 5198
+  issue: 5588
+language:
+  Python: 3052328
+  Shell: 118181
+  Batchfile: 24289
+  Makefile: 22528
+  Augeas: 7528
+  Dockerfile: 2847
+  DIGITAL Command Language: 557
+  Smarty: 342
+  Standard ML: 256
+totalBytes: 3228856
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 3
+    mergedPR: 20
+    openPR: 6
+    closedIssue: 6
+    openIssue: 6
+    commit: 40
+  last60d:
+    since: 2026-10-26
+    release: 5
+    mergedPR: 34
+    openPR: 8
+    closedIssue: 6
+    openIssue: 6
+    commit: 65
+  last90d:
+    since: 2026-09-26
+    release: 5
+    mergedPR: 44
+    openPR: 9
+    closedIssue: 8
+    openIssue: 7
+    commit: 77
+  last180d:
+    since: 2026-06-28
+    release: 7
+    mergedPR: 60
+    openPR: 11
+    closedIssue: 20
+    openIssue: 11
+    commit: 104
+  last360d:
+    since: 2025-12-30
+    release: 12
+    mergedPR: 128
+    openPR: 24
+    closedIssue: 58
+    openIssue: 33
+    commit: 219
+  last720d:
+    since: 2025-01-04
+    release: 24
+    mergedPR: 355
+    openPR: 34
+    closedIssue: 171
+    openIssue: 67
+    commit: 468
+total:
+  release: 78
+  mergedPR: 4179
+  openPR: 68
+  closedIssue: 5468
+  openIssue: 120
+  commit: 11506
+---
+path: /home/runner/.x-repo/github.com/certbot/certbot
+collectedAt: 2026-12-25T05:54:21Z
+loc:
+  Python:
+    code: 58140
+    comments: 5379
+    blanks: 11859
+    files: 366
+  Bitbake:
+    code: 6302
+    comments: 3421
+    blanks: 1709
+    files: 238
+  ReStructuredText:
+    code: 2687
+    comments: 0
+    blanks: 933
+    files: 97
+  Sh:
+    code: 2066
+    comments: 520
+    blanks: 346
+    files: 20
+  Json:
+    code: 1446
+    comments: 0
+    blanks: 0
+    files: 5
+  Toml:
+    code: 1046
+    comments: 88
+    blanks: 136
+    files: 24
+  Batch:
+    code: 805
+    comments: 17
+    blanks: 172
+    files: 15
+  Makefile:
+    code: 434
+    comments: 90
+    blanks: 111
+    files: 15
+  Ini:
+    code: 300
+    comments: 68
+    blanks: 41
+    files: 7
+  Bash:
+    code: 149
+    comments: 33
+    blanks: 22
+    files: 2
+  Yaml:
+    code: 124
+    comments: 53
+    blanks: 7
+    files: 2
+  Autoconf:
+    code: 121
+    comments: 0
+    blanks: 0
+    files: 19
+  Html:
+    code: 50
+    comments: 0
+    blanks: 2
+    files: 1
+  Dockerfile:
+    code: 45
+    comments: 24
+    blanks: 12
+    files: 2
+  Pan:
+    code: 5
+    comments: 5
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3381
+    blanks: 1190
+    files: 11
+  Text:
+    code: 0
+    comments: 4302
+    blanks: 693
+    files: 25
+total:
+  code: 73720
+  comments: 17381
+  blanks: 17233
+  files: 850
+---
+
+---
