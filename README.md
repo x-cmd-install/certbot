@@ -24,16 +24,6 @@ Total: **73,720** lines of code across **726** files in the top 5 languages.
 | Sh | 2,066 | 520 | 346 | 20 |
 | Json | 1,446 | 0 | 0 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.9 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/certbot/certbot>
@@ -47,22 +37,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,393 · **Forks**: 3,509 · **Open issues**: 5,588 · **Contributors**: 506
+- **Stars**: 33,392 · **Forks**: 3,510 · **Open issues**: 5,588 · **Contributors**: 506
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 4179 · **Open PRs**: 68 · **Closed issues**: 5468 · **Open issues**: 120 · **Commits**: 11506
+- **Releases**: 78 · **Merged PRs**: 4179 · **Open PRs**: 69 · **Closed issues**: 5468 · **Open issues**: 120 · **Commits**: 11506
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 20 | 6 | 6 | 6 | 40 |
-| last60d | 2026-10-27 | 5 | 34 | 8 | 6 | 6 | 65 |
-| 90d | 2026-09-27 | 5 | 44 | 9 | 8 | 7 | 77 |
-| last180d | 2026-06-29 | 7 | 60 | 11 | 20 | 11 | 104 |
-| 360d | 2025-12-31 | 12 | 128 | 24 | 58 | 33 | 219 |
-| last720d | 2025-01-05 | 24 | 355 | 34 | 171 | 67 | 467 |
+| 30d | 2026-11-27 | 3 | 20 | 6 | 6 | 6 | 39 |
+| last60d | 2026-10-28 | 5 | 33 | 9 | 6 | 6 | 58 |
+| 90d | 2026-09-28 | 5 | 44 | 10 | 8 | 7 | 75 |
+| last180d | 2026-06-30 | 7 | 60 | 12 | 20 | 10 | 103 |
+| 360d | 2026-01-01 | 12 | 128 | 25 | 58 | 33 | 216 |
+| last720d | 2025-01-06 | 24 | 352 | 35 | 170 | 67 | 467 |
 
 ## Release assets
 
@@ -97,4 +87,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:32Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:43:33Z._
