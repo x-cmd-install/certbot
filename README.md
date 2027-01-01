@@ -24,16 +24,6 @@ Total: **73,720** lines of code across **726** files in the top 5 languages.
 | Sh | 2,066 | 520 | 346 | 20 |
 | Json | 1,446 | 0 | 0 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.9 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/certbot/certbot>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,400 · **Forks**: 3,510 · **Open issues**: 5,588 · **Contributors**: 506
+- **Stars**: 33,400 · **Forks**: 3,511 · **Open issues**: 5,588 · **Contributors**: 506
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 19 | 6 | 6 | 6 | 39 |
-| last60d | 2026-11-01 | 4 | 32 | 8 | 6 | 6 | 58 |
-| 90d | 2026-10-02 | 5 | 43 | 10 | 8 | 6 | 75 |
-| last180d | 2026-07-04 | 7 | 59 | 12 | 20 | 10 | 103 |
-| 360d | 2026-01-05 | 12 | 127 | 25 | 58 | 33 | 216 |
-| last720d | 2025-01-10 | 23 | 344 | 35 | 167 | 66 | 452 |
+| 30d | 2026-12-02 | 3 | 19 | 6 | 6 | 6 | 39 |
+| last60d | 2026-11-02 | 4 | 32 | 7 | 6 | 6 | 58 |
+| 90d | 2026-10-03 | 5 | 43 | 10 | 8 | 6 | 75 |
+| last180d | 2026-07-05 | 7 | 59 | 12 | 20 | 10 | 103 |
+| 360d | 2026-01-06 | 12 | 127 | 25 | 57 | 33 | 216 |
+| last720d | 2025-01-11 | 23 | 343 | 35 | 165 | 66 | 449 |
 
 ## Release assets
 
@@ -88,25 +78,6 @@ Lowest-scoring checks:
 | [SHA256SUMS](https://github.com/certbot/certbot/releases/download/v5.12.1/SHA256SUMS) | 1.6 KiB | `other` |
 | [SHA256SUMS.asc](https://github.com/certbot/certbot/releases/download/v5.12.1/SHA256SUMS.asc) | 699 B | `other` |
 
-## Distribution status
-
-Reported by **870** distros on [repology.org](https://repology.org/project/certbot). **153** are ✅ on the latest upstream release, **682** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.5.0` | ⚠️ outdated |
-| Debian 14 | `5.5.0` | ⚠️ outdated |
-| Debian 13 | `4.0.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.0.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.9.0` | ⚠️ outdated |
-| Arch | `5.12.1` | ✅ latest |
-| Homebrew | `5.12.1` | ✅ latest |
-| Fedora rawhide | `5.12.0` | ⚠️ outdated |
-| Nix unstable | `5.12.0` | ⚠️ outdated |
-| Void | `5.1.0` | ⚠️ outdated |
-| Alpine edge | `5.12.1` | ✅ latest |
-| openSUSE Tumbleweed | `5.11.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `certbot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -116,4 +87,4 @@ Install metadata for certbot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:55Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:46:21Z._
